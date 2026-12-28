@@ -2,7 +2,7 @@
 
 ## 1-12
 
-![logo-1-12.png](https://cdn.songonline.top/2022/02/20/9e0c3df33f9dd.png)
+![logo-1-12.png](./preview/logo-1-12.png)
 
 ## 13-24
 ![logo-13-24.png](https://cdn.songonline.top/2022/02/20/a4597c39c970f.png)
